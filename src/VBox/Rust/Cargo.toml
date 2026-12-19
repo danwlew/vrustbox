@@ -1,0 +1,27 @@
+# vRustBox Rust workspace.
+#
+# Copyright (C) 2026 the vRustBox contributors.
+# SPDX-License-Identifier: GPL-3.0-only
+
+[workspace]
+resolver = "3"
+members = ["crates/vbox-sys"]
+
+[workspace.package]
+version = "7.2.97"
+edition = "2024"
+rust-version = "1.85"
+license = "GPL-3.0-only"
+publish = false
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+missing_debug_implementations = "warn"
+
+# Unwinding across the C ABI into VirtualBox is never allowed.
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+debug = 1

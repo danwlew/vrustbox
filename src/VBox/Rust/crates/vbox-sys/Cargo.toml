@@ -1,0 +1,11 @@
+[package]
+name = "vbox-sys"
+description = "Raw C ABI definitions shared between VirtualBox and its Rust components"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
