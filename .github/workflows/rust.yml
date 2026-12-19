@@ -1,0 +1,30 @@
+# Builds and tests the Rust workspace in src/VBox/Rust on the supported
+# host platforms (Linux and Windows x86-64).
+name: rust
+
+on:
+  push:
+    branches: [main]
+    paths: ["src/VBox/Rust/**", "include/**", ".github/workflows/rust.yml"]
+  pull_request:
+    paths: ["src/VBox/Rust/**", "include/**", ".github/workflows/rust.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: src/VBox/Rust
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal -c clippy -c rustfmt && rustup default stable
+      - run: cargo fmt --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
