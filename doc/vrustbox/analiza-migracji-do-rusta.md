@@ -121,9 +121,13 @@ Pierwsze zmiany, w kolejności:
 
 ## Zespół i zasoby
 
-Minimum to 4,5 etatu: tyle trzeba, żeby co pół roku wydawać podpisane paczki dla Windows i Linuksa x86-64, przenosić poprawki z upstreamu i powoli prowadzić pilota w Ruście. Pełny plan migracji z sekcji „Plan etapów” wymaga 7 etatów.
+Są dwa warianty obsady. **Docelowy** to 46 zespołów w 10 strumieniach (około 246 osób przy pełnej skali), uruchamianych w czterech falach od stycznia 2027. Podział pracy, zależności i fale są w [planie zespołów](plan-zespolow.md). **Minimalny**, opisany poniżej, to 4,5–7,25 etatu: wystarczy na półroczne wydania, przenoszenie poprawek z upstreamu i pilota w Ruście prowadzonego pojedynczymi strzałami.
 
-**Warunek brzegowy:** wszystkie terminy i bramki w tym dokumencie zakładają, że zespół jest skompletowany przed startem prac (minimum 4,5 etatu, 7,25 dla pełnej migracji). Przy mniejszym składzie najpierw wypadają etapy migracji do Rusta, potem przesuwają się wydania; utrzymanie i hotfixy bezpieczeństwa mają pierwszeństwo.
+Niezależnie od wariantu praca idzie strzałami: każda zmiana to jeden mały PR z własnymi testami, a kod Rust jest za flagą `VBOX_WITH_RUST_<MODUŁ>`.
+
+**Warunek brzegowy:** wszystkie terminy i bramki w tym dokumencie zakładają skompletowaną obsadę przed startem prac. W wariancie docelowym każda fala startuje dopiero z pełnym składem, a bez 9 zespołów fali 0 nie rusza nic. W wariancie minimalnym obowiązuje 4,5 etatu, a 7,25 dla pełnej migracji. Przy mniejszym składzie najpierw wypadają etapy migracji do Rusta, potem przesuwają się wydania; utrzymanie i hotfixy bezpieczeństwa mają pierwszeństwo.
+
+Tabela wariantu minimalnego:
 
 | Rola | Minimum (FTE) | Rekomendowane (FTE) | Zakres |
 | --- | --- | --- | --- |
@@ -194,7 +198,9 @@ Największe ryzyko to rozjazd z upstreamem: repozytorium jest mirrorem SVN Oracl
 | Licencja | Konflikt GPLv3 / CDDL z zależnościami | Dopuszczać tylko crate’y MIT/Apache-2.0/BSD; `cargo deny` w CI |
 | Wydajność urządzeń przeniesionych z R0 do R3 | Wolniejsze I/O dysków i sieci | Na początek tylko urządzenia bez ścieżek R0 (UART, część USB); benchmarki przed/po |
 
-**Warunek brzegowy planu:** plan jest wykonalny tylko przy skompletowanym zespole z sekcji „Zespół i zasoby”. Kalendarz wydań (pierwsze wydanie półroczne 27.10) zakłada pełny skład minimalny najpóźniej na początku rozwoju tego wydania, w kwietniu 2027. Każdy miesiąc opóźnienia w rekrutacji przesuwa bramki migracji o co najmniej tyle samo, a brak roli build i wydań lub QA blokuje same wydania. Przegląd składu zespołu przy każdej bramce decyduje, czy kolejny etap startuje.
+**Warunek brzegowy planu:** plan jest wykonalny tylko przy skompletowanym zespole z sekcji „Zespół i zasoby”. Kalendarz wydań (pierwsze wydanie półroczne 27.10) zakłada pełny skład minimalny najpóźniej na początku rozwoju tego wydania, w kwietniu 2027. Każdy miesiąc opóźnienia w rekrutacji przesuwa bramki migracji o co najmniej tyle samo, a brak roli build i wydań lub QA blokuje same wydania. W wariancie docelowym (46 zespołów) warunek dotyczy każdej fali osobno. Fala 0 (strumień A, B1, B2, G2, H1, I1, J3) musi być pełna w styczniu 2027, a fala 1 przed marcem 2027. Inaczej pilot GuestProperties nie zdąży do 27.04 TP. Szczegóły są w [planie zespołów](plan-zespolow.md). Przegląd składu zespołów przy każdej bramce decyduje, czy kolejny etap startuje.
+
+Dodanie ludzi nie przyspiesza warstwy wspólnej (`vbox-sys`, `vbox-rt`, owijki HGCM, PDM i VD). Jej przepustowość wyznacza górną granicę tempa wszystkich zespołów, więc ma najwyższy priorytet obsady.
 
 Warunki konieczne: kompetencje Rust w zespole przynajmniej na poziomie FFI i `unsafe`, utrzymanie zakresu platform hosta (Windows i Linux x86-64; każda kolejna platforma to dodatkowy build, podpisywanie i macierz testów), oraz uzgodnienie, czy fork ma kiedyś wracać do upstreamu — jeśli tak, każdy moduł musi zachować równoległą wersję C++.
 
