@@ -32,7 +32,7 @@
                      <p>Transient shares, that are added at runtime and disappear when the VM is powered off. These can be created using a check box in <ph conkeyref="vbox-conkeyref-phrases/vbox-mgr"/>, or by using the <codeph>--transient</codeph> option of the <userinput>VBoxManage sharedfolder add</userinput> command.</p>
                   </li>
          <li>
-            <p>Global shared folders are folders shared with all VMs on the host, and stored in VirtualBox settings. Use the <uicontrol>Make Global</uicontrol> option in <ph conkeyref="vbox-conkeyref-phrases/vbox-mgr"/> VM Settings, or the <codeph>global</codeph> option in <codeph>VBoxManage sharedfolder</codeph>.</p>
+            <p>Global shared folders are folders shared with all VMs on the host, and stored in <ph conkeyref="vbox-conkeyref-phrases/product-name"/> settings. Use the <uicontrol>Make Global</uicontrol> option in <ph conkeyref="vbox-conkeyref-phrases/vbox-mgr"/> VM Settings, or the <codeph>global</codeph> option in <codeph>VBoxManage sharedfolder</codeph>.</p>
          </li>
                </ul>
                <p>Shared folders can either be read-write or read-only. This means that the guest is either allowed to

@@ -5,7 +5,7 @@
     <body>
         <p>
             <table frame="all" rowsep="1" colsep="1">
-                <title>Host and Guest (VM) Platform Combinations Available in VirtualBox</title>
+                <title>Host and Guest (VM) Platform Combinations Available in <ph conkeyref="vbox-conkeyref-phrases/product-name"/></title>
                 <desc>Summary matrix of available host platforms and the Virtual machines they run.</desc>
                 <tgroup cols="4">
                     <colspec colname="c1" colnum="1" colwidth="1*" align="left"/>

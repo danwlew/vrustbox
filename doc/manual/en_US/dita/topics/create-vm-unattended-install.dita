@@ -17,7 +17,7 @@
         <p>Enter the <uicontrol>Domain Name</uicontrol> for the VM.</p>
       </li>
       <li>Select <uicontrol>Install in Background</uicontrol> if you want to create the VM without a GUI.</li>
-      <li>Unattended Guest Additions installation is available for some guests. Select <uicontrol>Install Guest Additions</uicontrol> if you would like <ph conkeyref="vbox-conkeyref-phrases/product-name"/> to install the Guest Additions after the OS. Specify the ISO to use, usually the default file that is part of the VirtualBox installation on the host machine.</li>
+      <li>Unattended Guest Additions installation is available for some guests. Select <uicontrol>Install Guest Additions</uicontrol> if you would like <ph conkeyref="vbox-conkeyref-phrases/product-name"/> to install the Guest Additions after the OS. Specify the ISO to use, usually the default file that is part of the <ph conkeyref="vbox-conkeyref-phrases/product-name"/> installation on the host machine.</li>
     </ol>
   </body>
 </topic>

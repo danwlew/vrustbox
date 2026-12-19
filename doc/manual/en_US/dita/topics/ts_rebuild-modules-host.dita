@@ -7,7 +7,7 @@
             <dlentry>
                 <dt>Details</dt>
                 <dd>
-                    <p>Some Linux distributions, for example Debian, do not provide tools that VirtualBox uses to verify kernel module signatures. If VirtualBox can't verify a module's signature, it will attempt to rebuild the kernel module on system boot. This can cause boot delays and the need to re-sign modules every time the machine is rebooted.</p>
+                    <p>Some Linux distributions, for example Debian, do not provide tools that <ph conkeyref="vbox-conkeyref-phrases/product-name"/> uses to verify kernel module signatures. If VirtualBox can't verify a module's signature, it will attempt to rebuild the kernel module on system boot. This can cause boot delays and the need to re-sign modules every time the machine is rebooted.</p>
                 </dd>
             </dlentry>
             <dlentry>
