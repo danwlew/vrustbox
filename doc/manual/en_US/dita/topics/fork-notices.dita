@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic
+  PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic xml:lang="en-us" id="fork-notices">
+  <title>Notices</title>
+  <body>
+    <section>
+      <title>Modified Version</title>
+      <p>This document is a modified version of the Oracle VirtualBox User Guide for Release 7.2,
+        Copyright (C) Oracle and/or its affiliates. All rights reserved.</p>
+      <p>It has been modified by the <ph conkeyref="vbox-conkeyref-phrases/product-name"/> project.
+        Modifications began on 2026-12-19. Modifications Copyright (C) 2026 the
+        <ph conkeyref="vbox-conkeyref-phrases/product-name"/> contributors.</p>
+      <p>Summary of modifications:</p>
+      <ul>
+        <li>The product name and the name of the graphical user interface have been changed to
+          <ph conkeyref="vbox-conkeyref-phrases/product-name"/> and
+          <ph conkeyref="vbox-conkeyref-phrases/vbox-mgr"/>.</li>
+        <li>References to web sites and products owned by Oracle now name Oracle explicitly.</li>
+        <li>This notices section has been added.</li>
+      </ul>
+    </section>
+    <section>
+      <title>License</title>
+      <p>This document is distributed under the terms of the GNU General Public License, version 3,
+        the same terms under which the original document was distributed. The license text is
+        included with the source code in the files <filepath>COPYING</filepath> and
+        <filepath>LICENSE.txt</filepath>. Third-party components keep their own licenses, as
+        listed in the licensing information.</p>
+    </section>
+    <section>
+      <title>Trademarks</title>
+      <p>Oracle and VirtualBox are registered trademarks of Oracle and/or its affiliates. Other
+        names may be trademarks of their respective owners.</p>
+      <p><ph conkeyref="vbox-conkeyref-phrases/product-name"/> is an independent project based on
+        the source code of <ph conkeyref="vbox-conkeyref-phrases/upstream-name"/>. It is not
+        affiliated with, sponsored by, or endorsed by Oracle. Where this document names
+        <ph conkeyref="vbox-conkeyref-phrases/upstream-name"/>,
+        <ph conkeyref="vbox-conkeyref-phrases/vbox-ext"/>, or
+        <ph conkeyref="vbox-conkeyref-phrases/oci"/>, it refers to products of Oracle.</p>
+    </section>
+  </body>
+</topic>

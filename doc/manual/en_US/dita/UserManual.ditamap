@@ -3,7 +3,7 @@
 <!-- The bookmap ID is imperative and matched the Jarvis GUID required to build and pretty much do anything -->
 <bookmap id="EN-VBOX-7-2-USER" xml:lang="en-US">
    <booktitle>
-    <booklibrary>Oracle VirtualBox</booklibrary>
+    <booklibrary>vRustBox</booklibrary>
     <mainbooktitle>User Guide for Release 7.2</mainbooktitle>
    </booktitle>
    <bookmeta>
@@ -29,6 +29,7 @@
    <!-- Chunking should be set with chunk="to-content" in each chapter.  -->
    <frontmatter>
        <mapref href="conkeyrefs.ditamap" format="ditamap" toc="no" processing-role="resource-only"/>
+       <notices href="topics/fork-notices.dita"/>
        <booklists>
           <toc/>
           <figurelist/>

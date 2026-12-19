@@ -8,7 +8,7 @@
       <dlentry>
         <dt>Details</dt>
         <dd>
-          <p>The ZFS file system's Adaptive Replacement Cache (ARC) uses a portion of the system's RAM to store frequently accessed data to significantly speed up accessing and reading file system data. The memory used by the ZFS ARC can become fragmented (for example, when cached file system data is deleted and the kernel has yet to recover the memory buffers). This can prevent applications such as VirtualBox from starting.</p>
+          <p>The ZFS file system's Adaptive Replacement Cache (ARC) uses a portion of the system's RAM to store frequently accessed data to significantly speed up accessing and reading file system data. The memory used by the ZFS ARC can become fragmented (for example, when cached file system data is deleted and the kernel has yet to recover the memory buffers). This can prevent applications such as <ph conkeyref="vbox-conkeyref-phrases/product-name"/> from starting.</p>
         </dd>
       </dlentry>
       <dlentry>

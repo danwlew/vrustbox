@@ -40,7 +40,7 @@
     <pre xml:space="preserve">sudo ./VirtualBox.run install</pre>
     <p>Or if you do not have the <userinput>sudo</userinput> command available, run the following as root instead: </p>
     <pre xml:space="preserve">./VirtualBox.run install</pre>
-    <p>Add every user who needs to access USB devices from a VirtualBox guests to the group <codeph>vboxusers</codeph>.
+    <p>Add every user who needs to access USB devices from <ph conkeyref="vbox-conkeyref-phrases/product-name"/> guests to the group <codeph>vboxusers</codeph>.
       Either use the OS user management tools or run the following command as root: </p>
     <pre xml:space="preserve">sudo usermod -a -G vboxusers username</pre>
     <note>
